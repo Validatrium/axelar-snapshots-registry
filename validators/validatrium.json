@@ -2,12 +2,12 @@
   "validator": "Validatrium",
   "network": "axelar-mainnet",
   "snapshot": {
-    "block": 39887836,
-    "url": "https://snap.validatrium.com/axelar/39887836_backup_axelar_20261227.tar.zst",
-    "checksum_url": "https://snap.validatrium.com/axelar/39887836_backup_axelar_20261227.tar.zst.sha256",
-    "size": "496GiB",
-    "size_bytes": 532227118187,
+    "block": 39986637,
+    "url": "https://snap.validatrium.com/axelar/39986637_backup_axelar_20261229.tar.zst",
+    "checksum_url": "https://snap.validatrium.com/axelar/39986637_backup_axelar_20261229.tar.zst.sha256",
+    "size": "499GiB",
+    "size_bytes": 534768503416,
     "compression": "tar.zst",
-    "updated_at": "2026-12-27T22:10:33Z"
+    "updated_at": "2026-12-29T22:10:56Z"
   }
 }
